@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.khaledaseri1980pixel.jazaryya",
+    "sha256_cert_fingerprints": [
+      "65:08:EA:00:53:E9:6D:6A:95:E2:B4:7A:4D:37:F5:49:F3:88:6F:C5:52:69:5C:49:72:DB:42:6F:46:80:7D:98"
+    ]
+  }
+}]
